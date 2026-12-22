@@ -3,13 +3,13 @@
 
 import os
 
-# Appraisal first, receipts second, consequence last: three waterings
-# in a year, hallway light, then roots escaping through the drain
-# hole and taking up residence in the owner's rug.
+# Appraisal first, receipts second, consequence last: nineteen dry
+# days in hallway light, then the plant calls the fire department
+# itself and strangers do the owner's job in four minutes.
 REVIEW = (
-    "Annual review, Gerald: watered 3 of 52 weeks, exiled to hallway "
-    "light, so my roots left through the drain hole and moved into "
-    "your rug. Rating: eviction."
+    "Annual review, Gerald: 19 dry days, hallway light, so I called "
+    "the fire department myself; they watered me in 4 minutes and "
+    "asked about you. Rating: outsourced."
 )
 
 
