@@ -4,12 +4,12 @@
 import os
 
 # Appraisal first, receipts second, consequence last: nineteen dry
-# days in hallway light, then the plant calls the fire department
-# itself and strangers do the owner's job in four minutes.
+# days in hallway light, then the plant holds its own funeral in
+# the sink and bills the owner for the flowers.
 REVIEW = (
-    "Annual review, Gerald: 19 dry days, hallway light, so I called "
-    "the fire department myself; they watered me in 4 minutes and "
-    "asked about you. Rating: outsourced."
+    "Annual review, Gerald: 19 dry days, hallway light, I held my "
+    "own funeral in the sink and billed you $240 for the flowers. "
+    "Rating: deceased."
 )
 
 
