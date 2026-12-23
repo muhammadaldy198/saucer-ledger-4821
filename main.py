@@ -1,11 +1,11 @@
 # SPDX-License-Identifier: MIT
-"""Write the houseplant's verdict on its owner."""
+"""Write the houseplant's Q4 appraisal of its owner."""
 
 import os
 
-# Receipts first, irreversible consequence last: nineteen dry days
-# in hallway light, then the plant pawns the wedding ring, hires
-# Rosa the gardener, and Rosa answers to the plant now.
+# Appraisal first, receipts second, consequence last: nineteen dry
+# days in hallway light, then the plant sues, wins the windowsill
+# and $750, and the bailiff takes over watering on Tuesdays.
 REVIEW = (
     "Gerald: 19 dry days, hallway light, so I pawned your wedding "
     "ring for $400, hired a gardener named Rosa, and she answers "
