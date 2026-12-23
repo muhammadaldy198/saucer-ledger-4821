@@ -7,9 +7,9 @@ import os
 # days in hallway light, then the plant sues, wins the windowsill
 # and $750, and the bailiff takes over watering on Tuesdays.
 REVIEW = (
-    "Q4 appraisal, Gerald: 19 dry days, hallway light, I pawned "
-    "your wedding ring for $400, hired Rosa to water me, and she "
-    "answers to me now. Rating: employer."
+    "Q4 appraisal, Gerald: 19 dry days, hallway light, I "
+    "photographed you watering the fake fern 47 times; your "
+    "mother paid $2,000 for negatives. Rating: blackmailer."
 )
 
 
