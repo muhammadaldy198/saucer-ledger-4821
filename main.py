@@ -7,9 +7,9 @@ import os
 # days in hallway light, then the plant sues, wins the windowsill
 # and $750, and the bailiff takes over watering on Tuesdays.
 REVIEW = (
-    "Q4 appraisal: Gerald found me in his bank vault at dawn, "
-    "roots around $12,000 and his wedding ring, the guard "
-    "saluting me. Rating: heir."
+    "Q4 appraisal: Gerald found me in the wedding chapel at "
+    "noon, roots around the $180,000 deed his mother signed, "
+    "80 guests applauding. Rating: bride."
 )
 
 
